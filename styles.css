@@ -1,0 +1,161 @@
+.bdc-chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+}
+
+.bdc-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  gap: 8px;
+}
+
+.bdc-chat-title-wrap {
+  min-width: 0;
+}
+
+.bdc-chat-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bdc-chat-status {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bdc-chat-refresh-btn {
+  font-size: 11px;
+  padding: 4px 8px;
+  flex-shrink: 0;
+}
+
+.bdc-chat-quickbar {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  flex-wrap: wrap;
+}
+
+.bdc-chat-chip {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.bdc-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bdc-chat-msg {
+  max-width: 90%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.bdc-chat-msg-self {
+  align-self: flex-end;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.bdc-chat-msg-self a {
+  color: var(--text-on-accent);
+  text-decoration: underline;
+}
+
+.bdc-chat-msg-bot {
+  align-self: flex-start;
+  background-color: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.bdc-chat-msg-meta {
+  font-size: 10px;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.bdc-chat-msg-body p:first-child {
+  margin-top: 0;
+}
+
+.bdc-chat-msg-body p:last-child {
+  margin-bottom: 0;
+}
+
+.bdc-chat-system-note {
+  padding: 10px;
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.bdc-chat-input-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.bdc-chat-input {
+  width: 100%;
+  resize: vertical;
+  min-height: 48px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.bdc-chat-send-btn {
+  align-self: flex-end;
+}
+
+/* ── Sync Modal (Fase 6) ── */
+.bdc-sync-status {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.bdc-sync-list {
+  max-height: 180px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.bdc-sync-commit-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.bdc-sync-commit-input {
+  width: 100%;
+}
+
+.bdc-sync-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-bdc-plugin",
+  "name": "BdC – Base de Conocimiento CEPRUD",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Integra tu Base de Conocimiento (GitHub) y el chat LLM/Maubot directamente en Obsidian.",
+  "author": "CEPRUD / UGR",
+  "authorUrl": "http://localhost",
+  "isDesktopOnly": false
+}
